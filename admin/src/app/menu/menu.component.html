@@ -1,0 +1,73 @@
+<div class="left-side-menu">
+
+    <div class="h-100" data-simplebar>
+
+        <!-- User box -->
+        <div class="user-box text-center">
+
+            <img src="assets/images/logo.png" alt="admin-img" title="{{this.userDetails.prenom}} {{this.userDetails.nom}}" class="rounded-circle img-thumbnail avatar-md">
+            <div class="dropdown">
+                <p>{{this.userDetails.prenom}} {{this.userDetails.nom}}</p>
+            </div>
+            <p class="text-muted left-user-info">{{this.userDetails.role}} </p>
+        </div>
+
+        <!--- Sidemenu -->
+        <div id="sidebar-menu">
+
+            <ul id="side-menu">
+                <li class="menu-title">Menu</li>
+                <li>
+                    <a href="/home">
+                        <i class="mdi mdi-view-dashboard-outline"></i>
+                        <span> Accueil </span>
+                    </a>
+                </li>
+                <li>
+                    <a href="/liste-admin">
+                        <i class="mdi mdi-briefcase-outline"></i>
+                        <span> Administrateurs</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="/liste-client">
+                        <i class="mdi mdi-briefcase-outline"></i>
+                        <span> Clients</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="/liste-produit">
+                        <i class="mdi mdi-book-open-page-variant-outline"></i>
+                        <span> Produits </span>
+                    </a>
+                </li>
+                <li>
+                    <a href="/liste-contact">
+                        <i class="mdi mdi-email-outline"></i>
+                        <span> Contacts </span>
+                    </a>
+                </li>
+                <li>
+                    <a href="/liste-reservation">
+                        <i class="mdi mdi-clipboard-outline"></i>
+                        <span> Réservations </span>
+                    </a>
+                </li>
+                <li>
+                    <a href="/ajouter-admin">
+                        <i class="mdi mdi-account-plus"></i>
+                        <span> Ajouter Admin </span>
+                    </a>
+                </li>
+                <li>
+                    <a href="/ajouter-produit">
+                        <i class="mdi mdi-basket"></i>
+                        <span> Ajouter Produit </span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+        <!-- End Sidebar -->
+    </div>
+</div>

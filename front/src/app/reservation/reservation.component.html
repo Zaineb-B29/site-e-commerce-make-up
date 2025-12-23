@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="meta description">
+
+    <!-- Site title -->
+    <title>Melani-Multipurpose eCommerce Bootstrap 5 Template</title>
+
+</head>
+
+<body>
+
+
+    <!-- header area start -->
+    <app-header></app-header>
+    <!-- header area end -->
+
+    <!-- breadcrumb area start -->
+    <div class="breadcrumb-area">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="breadcrumb-wrap">
+                        <nav aria-label="breadcrumb">
+                            <ul class="breadcrumb">
+                                <li class="breadcrumb-item"><a href="/home">Acceuil</a></li>
+                                <li class="breadcrumb-item active" aria-current="page">Mes réservations</li>
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- breadcrumb area end -->
+
+    <!-- page main wrapper start -->
+    <main>
+        <!-- contact wrapper area start -->
+        <div class="contact-top-area pt-100 pb-98 pt-sm-58 pb-sm-58">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="section-title text-center pb-44">
+                            <h2>Mes réservations</h2>
+                        </div>
+                    </div>
+                </div>
+                <!-- section title end -->
+
+                <div class="container-fluid">
+
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="card">
+                                <div class="card-body">
+                                    <h4 class="mt-0 header-title">Mes réservations</h4>
+                                    <table id="datatable" class="table table-bordered dt-responsive table-responsive nowrap">
+                                        <thead>
+                                            <tr>
+                                                <th>Id Réservation</th>
+                                                <th>Prix</th>
+                                                <th>Nom produit</th>
+                                            </tr>
+                                        </thead>
+
+                                        <tbody>
+                                            <tr *ngFor="let reservation of listReservation">
+                                                <td>{{reservation.id}}</td>
+                                                <td>{{reservation.produit.prix}}</td>
+                                                <td>{{reservation.produit.nom}}</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    <!-- end row -->
+                </div>
+            </div>
+        </div>
+        <!-- contact wrapper area end -->
+    </main>
+    <!-- page main wrapper end -->
+
+    <!-- footer area start -->
+    <app-footer></app-footer>
+    <!-- footer area end -->
+
+    <!-- Scroll to top start -->
+    <div class="scroll-top not-visible">
+        <i class="fa fa-angle-up"></i>
+    </div>
+    <!-- Scroll to Top End -->
+
+
+</body>
+
+</html>

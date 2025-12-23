@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Datatables | Adminto - Template Admin Responsive</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta content="Un modèle complet d'administration que vous pouvez utiliser pour construire des CRM, CMS, etc." name="description" />
+    <meta content="Coderthemes" name="author" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+</head>
+
+<body>
+
+    <!-- Début de la page -->
+    <div id="wrapper">
+
+        <!-- Début du Topbar -->
+        <app-header></app-header>
+        <!-- Fin du Topbar -->
+
+        <!-- ========== Début du menu latéral ========== -->
+        <app-menu></app-menu>
+        <!-- Fin du menu latéral -->
+
+        <!-- ============================================================== -->
+        <!-- Début du contenu de la page -->
+        <!-- ============================================================== -->
+
+        <div class="content-page">
+            <div class="content">
+
+                <!-- Début du contenu-->
+                <div class="container-fluid">
+
+                    <div class="row">
+                        <h1>Contacts</h1>
+                        <div class="col-12">
+                            <div class="card">
+                                <div class="card-body">
+
+                                    <table id="datatable" class="table table-bordered dt-responsive table-responsive nowrap">
+                                        <thead>
+                                            <tr>
+                                                <th>Id</th>
+                                                <th>Nom</th>
+                                                <th>Email</th>
+                                                <th>Numéro de téléphone</th>
+                                                <th>Sujet</th>
+                                                <th>Message</th>
+                                                <th>action</th>
+
+                                            </tr>
+                                        </thead>
+
+                                        <tbody>
+                                            <tr *ngFor="let contact of listeContact">
+                                                <td>{{contact.id}}</td>
+                                                <td>{{contact.nom}}</td>
+                                                <td>{{contact.email}}</td>
+                                                <td>{{contact.tlf}}</td>
+                                                <td>{{contact.sujet}}</td>
+                                                <td>{{contact.msg}}</td>
+                                                <td><button type="submit" class="btn btn-danger" (click)="DeleteContact(contact)">Supprimer</button></td>
+
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    <!-- fin row -->
+
+                </div>
+                <!-- container-fluid -->
+
+            </div>
+            <!-- content -->
+
+            <!-- Début du footer -->
+            <app-footer></app-footer>
+            <!-- Fin du footer -->
+
+        </div>
+
+        <!-- ============================================================== -->
+        <!-- Fin du contenu de la page -->
+        <!-- ============================================================== -->
+
+    </div>
+    <!-- END wrapper -->
+
+    <!-- Right Sidebar -->
+    <div class="offcanvas offcanvas-end right-bar" tabindex="-1" id="theme-settings-offcanvas">
+        <div data-simplebar class="h-100">
+            <!-- Contenu du Right Sidebar -->
+        </div>
+    </div>
+    <!-- fin du menu à défilement-->
+    <!-- /Right-bar -->
+
+    <!-- Overlay du Right bar-->
+    <div class="rightbar-overlay"></div>
+
+</body>
+
+</html>

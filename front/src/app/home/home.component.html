@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="meta description">
+    <!-- Site title -->
+    <title>Sheglam</title>
+</head>
+
+<body>
+
+    <!-- header area start -->
+    <app-header></app-header>
+    <!-- header area end -->
+
+    <!-- slider area start -->
+    <div class="hero-area">
+        <div class="hero-slider-active slider-arrow-style slick-dot-style hero-dot">
+            <div class="hero-single-slide hero-1 d-flex align-items-center" style="background-image: url(assets/img/slider/slide-2.jpg);">
+                <div class="container">
+                    <div class="row">
+                        <div class="col">
+                            <div class="slider-content">
+                                <h1>Beauté sans limites</h1>
+                                <h4>Magasinez des soins capillaires, du maquillage, des soins de la peau, des soins des ongles et bien plus encore de qualité supérieure.</h4>
+                                <p><em>Parce que votre beauté mérite le meilleur, sans compromis !</em></p>
+                                <a href="/produit" class="slider-btn">Découvrir</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- slider area end -->
+
+
+    <!-- banner feature start -->
+    <div class="banner-feature-area bg-navy-blue pt-62 pb-60 pt-sm-56 pb-sm-20">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-4">
+                    <div class="banner-single-feature text-center mb-sm-30">
+                        <i class="ion-paper-airplane"></i>
+                        <h4>LIVRAISON GRATUITE</h4>
+                        <p>Profitez de la livraison gratuite sur toutes vos commandes de maquillage.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-4">
+                    <div class="banner-single-feature text-center mb-sm-30">
+                        <i class="ion-ios-time-outline"></i>
+                        <h4>ESSAI DE 30 JOURS</h4>
+                        <p>Testez nos produits en toute sérénité et retournez-les sous 30 jours si besoin.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-4">
+                    <div class="banner-single-feature text-center mb-sm-30">
+                        <i class="ion-trophy"></i>
+                        <h4>QUALITÉ GARANTIE</h4>
+                        <p>Nos cosmétiques sont testés et approuvés pour une qualité exceptionnelle.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- banner feature end -->
+
+    <main>
+        <div class="shop-main-wrapper pt-100 pb-100 pt-sm-58 pb-sm-58">
+            <div class="container">
+                <div class="row">
+                    <div class="col-xl-3 col-lg-4 order-2 order-lg-1">
+                        <div class="sidebar-wrapper mt-md-100 mt-sm-48">
+
+                            <!-- single sidebar start -->
+
+                            <!-- single sidebar end -->
+                        </div>
+                    </div>
+                    <!-- product view wrapper area start -->
+                    <div class="col-12">
+                        <div class="shop-product-wrapper">
+                            <!-- shop product top wrap start -->
+
+                            <!-- shop product top wrap start -->
+                            <!-- product view mode wrapper start -->
+                            <div class="shop-product-wrap grid row">
+                                <!-- products are here-->
+
+                                <div class="col-xl-4 col-lg-6 col-md-4 col-sm-6" *ngFor="let produit of listeProduit">
+                                    <!-- product grid item start -->
+                                    <div class="product-item mb-20">
+                                        <div class="product-thumb">
+                                            <a href="product-details.html">
+                                                <img [src]="produit.image" style="width: 130px">
+                                            </a>
+
+                                        </div>
+                                        <div class="product-description text-center">
+                                            <div class="manufacturer">
+                                                <p><a href="product-details.html">{{produit.marque}}</a></p>
+                                            </div>
+                                            <div class="product-name">
+                                                <h3><a href="product-details.html">{{produit.nom}}</a></h3>
+                                            </div>
+                                            <div class="price-box">
+                                                <span class="regular-price">{{produit.prix}} TND</span>
+
+                                            </div>
+                                            <div class="product-btn" *ngIf="IsloggedIn">
+                                                <a type="submit" (click)="reserver(produit)"><i class="ion-bag"></i>Reserver</a>
+
+                                            </div>
+                                            <div class="product-btn" *ngIf="!IsloggedIn">
+                                                <a href="/login"><i class="ion-bag "></i>Connexion</a>
+
+                                            </div>
+
+                                            <div class="hover-box text-center ">
+                                                <div class="ratings ">
+                                                    <span><i class="fa fa-star "></i></span>
+                                                    <span><i class="fa fa-star "></i></span>
+                                                    <span><i class="fa fa-star "></i></span>
+                                                    <span><i class="fa fa-star "></i></span>
+                                                    <span><i class="fa fa-star "></i></span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- product grid item end -->
+                                    <!-- product list item start -->
+
+                                    <!-- product list item end -->
+                                </div>
+
+                            </div>
+                            <!-- product view mode wrapper start -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+
+
+    <!-- footer area start -->
+    <app-footer></app-footer>
+    <!-- footer area end -->
+
+
+
+
+
+    <!-- Scroll to top start -->
+    <div class="scroll-top not-visible">
+        <i class="fa fa-angle-up"></i>
+    </div>
+    <!-- Scroll to Top End -->
+
+</body>
+
+</html>

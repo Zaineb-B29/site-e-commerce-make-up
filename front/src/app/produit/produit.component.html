@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+
+
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="meta description">
+
+    <!-- Site title -->
+    <title>Sheglam</title>
+
+</head>
+
+<body>
+
+
+    <!-- header area start -->
+    <app-header></app-header>
+    <!-- header area end -->
+
+    <!-- breadcrumb area start -->
+    <div class="breadcrumb-area">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="breadcrumb-wrap">
+                        <nav aria-label="breadcrumb">
+                            <ul class="breadcrumb">
+                                <li class="breadcrumb-item"><a href="/home">Acceuil</a></li>
+                                <li class="breadcrumb-item"><a href="shop-grid-left-sidebar.html">Produits</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- breadcrumb area end -->
+
+    <!-- page main wrapper start -->
+    <main>
+        <div class="shop-main-wrapper pt-100 pb-100 pt-sm-58 pb-sm-58">
+            <div class="container">
+                <div class="row">
+                    <div class="col-xl-3 col-lg-4 order-2 order-lg-1">
+                        <div class="sidebar-wrapper mt-md-100 mt-sm-48">
+
+                            <!-- single sidebar start -->
+
+                            <!-- single sidebar end -->
+                        </div>
+                    </div>
+                    <!-- product view wrapper area start -->
+                    <div class="col-12">
+                        <div class="shop-product-wrapper">
+                            <!-- shop product top wrap start -->
+
+                            <!-- shop product top wrap start -->
+                            <!-- product view mode wrapper start -->
+                            <div class="shop-product-wrap grid row">
+                                <!-- products are here-->
+
+                                <div class="col-xl-4 col-lg-6 col-md-4 col-sm-6" *ngFor="let produit of listeProduit">
+                                    <!-- product grid item start -->
+                                    <div class="product-item mb-20">
+                                        <div class="product-thumb">
+                                            <a href="/produit">
+                                                <img [src]="produit.image" style="width: 130px">
+                                            </a>
+
+                                        </div>
+                                        <div class="product-description text-center">
+                                            <div class="manufacturer">
+                                                <p><a href="/produit">{{produit.marque}}</a></p>
+                                            </div>
+                                            <div class="product-name">
+                                                <h3><a href="/produit">{{produit.nom}}</a></h3>
+                                            </div>
+                                            <div class="price-box">
+                                                <span class="regular-price">{{produit.prix}} TND</span>
+
+                                            </div>
+                                            <div class="product-btn" *ngIf="IsloggedIn">
+                                                <a type="submit" (click)="reserver(produit)"><i class="ion-bag"></i>Réserver</a>
+
+                                            </div>
+                                            <div class="product-btn" *ngIf="!IsloggedIn">
+                                                <a href="/login"><i class="ion-bag "></i>Connexion</a>
+
+                                            </div>
+
+                                            <div class="hover-box text-center ">
+                                                <div class="ratings ">
+                                                    <span><i class="fa fa-star "></i></span>
+                                                    <span><i class="fa fa-star "></i></span>
+                                                    <span><i class="fa fa-star "></i></span>
+                                                    <span><i class="fa fa-star "></i></span>
+                                                    <span><i class="fa fa-star "></i></span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- product grid item end -->
+                                    <!-- product list item start -->
+
+                                    <!-- product list item end -->
+                                </div>
+
+                            </div>
+                            <!-- product view mode wrapper start -->
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <!-- page main wrapper end -->
+
+
+    <!-- footer area start -->
+    <app-footer></app-footer>
+    <!-- footer area end -->
+
+
+    <!-- Quick view modal start -->
+
+    <!-- Quick view modal end -->
+
+
+    <!-- Scroll to top start -->
+    <div class="scroll-top not-visible ">
+        <i class="fa fa-angle-up "></i>
+    </div>
+    <!-- Scroll to Top End -->
+
+
+
+
+</body>
+
+
+
+</html>

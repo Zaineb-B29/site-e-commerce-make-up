@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+
+<head>
+    <meta charset="utf-8" />
+    <title>Dashboard | Adminto - Responsive Admin Dashboard Template</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta content="A fully featured admin theme which can be used to build CRM, CMS, etc." name="description" />
+    <meta content="Coderthemes" name="author" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+</head>
+
+<body>
+
+    <!-- Begin page -->
+    <div id="wrapper">
+
+
+        <!-- Topbar Start -->
+        <app-header></app-header>
+        <!-- end Topbar -->
+
+        <!-- ========== Left Sidebar Start ========== -->
+        <app-menu></app-menu>
+        <!-- Left Sidebar End -->
+
+        <!-- ============================================================== -->
+        <!-- Start Page Content here -->
+        <!-- ============================================================== -->
+
+        <div class="content-page">
+            <div class="content">
+
+                <!-- Start Content-->
+                <div class="container-fluid">
+                    <h1>Accueil</h1>
+                    <div class="row">
+                        <div class="col-xl-3 col-md-6">
+                            <a href="/liste-admin">
+                                <div class="card">
+                                    <div class="card-body">
+                                        <h4 class="header-title mt-0 mb-4">Administrateurs</h4>
+                                        <div class="widget-chart-1">
+                                            <div class="widget-detail-1 text-end">
+                                                <h2 class="fw-normal pt-2 mb-1"> {{totalAdmins}} </h2>
+                                                <p class="text-muted mb-1">Administrateur(s)</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <!-- end col -->
+
+                        <div class="col-xl-3 col-md-6">
+                            <a href="/liste-client">
+                                <div class="card">
+                                    <div class="card-body">
+                                        <h4 class="header-title mt-0 mb-4">Les Clients</h4>
+                                        <div class="widget-chart-1">
+                                            <div class="widget-detail-1 text-end">
+                                                <h2 class="fw-normal pt-2 mb-1"> {{totalClients}} </h2>
+                                                <p class="text-muted mb-1">Client(s)</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <!-- end col -->
+
+                        <div class="col-xl-3 col-md-6">
+                            <a href="/liste-produit">
+                                <div class="card">
+                                    <div class="card-body">
+                                        <h4 class="header-title mt-0 mb-4">Les Produits</h4>
+
+                                        <div class="widget-chart-1">
+                                            <div class="widget-detail-1 text-end">
+                                                <h2 class="fw-normal pt-2 mb-1"> {{totalProduits}} </h2>
+                                                <p class="text-muted mb-1">Produit(s)</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <!-- end col -->
+                        <div class="col-xl-3 col-md-6">
+                            <a href="/liste-contact">
+                                <div class="card">
+                                    <div class="card-body">
+                                        <h4 class="header-title mt-0 mb-4">Les Contacts</h4>
+                                        <div class="widget-chart-1">
+                                            <div class="widget-detail-1 text-end">
+                                                <h2 class="fw-normal pt-2 mb-1"> {{totalContacts}} </h2>
+                                                <p class="text-muted mb-1">Contact(s)</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <!-- end col -->
+                        <div class="col-xl-3 col-md-6">
+                            <a href="/liste-reservation">
+                                <div class="card">
+                                    <div class="card-body">
+                                        <h4 class="header-title mt-0 mb-4">Les Réservations</h4>
+                                        <div class="widget-chart-1">
+                                            <div class="widget-detail-1 text-end">
+                                                <h2 class="fw-normal pt-2 mb-1"> {{totalReservations}} </h2>
+                                                <p class="text-muted mb-1">Réservation(s)</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <!-- end col -->
+                    </div>
+                    <!-- end row -->
+
+                </div>
+                <!-- container-fluid -->
+
+            </div>
+            <!-- content -->
+
+            <!-- Footer Start -->
+            <app-footer></app-footer>
+            <!-- end Footer -->
+
+        </div>
+
+        <!-- ============================================================== -->
+        <!-- End Page content -->
+        <!-- ============================================================== -->
+
+
+    </div>
+    <!-- END wrapper -->
+
+
+
+
+
+
+
+</body>
+
+
+
+</html>

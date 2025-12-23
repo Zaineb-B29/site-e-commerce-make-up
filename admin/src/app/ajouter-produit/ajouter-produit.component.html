@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="utf-8" />
+    <title>Form Components | Adminto - Responsive Admin Dashboard Template</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta content="A fully featured admin theme which can be used to build CRM, CMS, etc." name="description" />
+    <meta content="Coderthemes" name="author" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+</head>
+
+<body>
+
+    <!-- Begin page -->
+    <div id="wrapper">
+        <!-- Topbar Start -->
+        <app-header></app-header>
+        <!-- end Topbar -->
+        <!-- ========== Left Sidebar Start ========== -->
+        <app-menu></app-menu>
+        <!-- Left Sidebar End -->
+
+        <!-- ============================================================== -->
+        <!-- Start Page Content here -->
+        <!-- ============================================================== -->
+
+        <div class="content-page">
+            <div class="content">
+                <!-- Start Content-->
+                <div class="container-fluid">
+                    <!-- Form row -->
+                    <div class="row">
+                        <h1>Ajouter Produit</h1>
+                        <div class="col-12">
+                            <div class="card">
+                                <div class="card-body">
+                                    <form (ngSubmit)="addNewProduit()" [formGroup]="produitForm">
+                                        <div class="row ">
+                                            <label for="inputdescription4 " class="form-label ">Insérer Image</label>
+                                            <input type="file" class="form-control " id="inputimage " (change)=" onSelectFile($event) " formControlName="image">
+                                        </div>
+                                        <div class=" row ">
+                                            <div class="col-md-6 mb-3 ">
+                                                <label for="inputdescription4 " class="form-label ">Categorie</label>
+                                                <input type="text " class="form-control " id="inputCategorie " placeholder="categorie " formControlName="categorie">
+                                            </div>
+
+                                            <div class=" col-md-6 mb-3 ">
+                                                <label for="inputPassword4 " class="form-label ">Couleur</label>
+                                                <input type="text " class="form-control " id="inputcouleur " placeholder="couleur " formControlName="couleur">
+                                            </div>
+                                        </div>
+                                        <div class="row ">
+                                            <div class="col-md-6 mb-3 ">
+                                                <label for="inputdescription4 " class="form-label ">Description</label>
+                                                <input type="text " class="form-control " id="inputdescription " placeholder="description " formControlName="description">
+                                            </div>
+                                            <div class="col-md-6 mb-3 ">
+                                                <label for="inputmarque4 " class="form-label ">Marque</label>
+                                                <input type="text " class="form-control " id="inputmdp " placeholder="marque " formControlName="marque">
+                                            </div>
+                                        </div>
+                                        <div class="row ">
+                                            <div class="col-md-6 mb-3 ">
+                                                <label for="inputnom4 " class="form-label ">Nom</label>
+                                                <input type="text " class="form-control " id="inputnom " placeholder="nom " formControlName="nom">
+                                            </div>
+                                            <div class="col-md-6 mb-3 ">
+                                                <label for="inputPrix4 " class="form-label ">Prix</label>
+                                                <input type="text " class="form-control " id="inputprix " placeholder="prix " formControlName="prix">
+                                            </div>
+                                        </div>
+                                        <div class="row ">
+                                            <div class="col-md-6 mb-3 ">
+                                                <label for="inputquantite4 " class="form-label ">Quantite</label>
+                                                <input type="number " class="form-control " id="inputQuantite " placeholder="quantite " formControlName="quantite">
+                                            </div>
+                                        </div>
+                                        <span [innerHTML]="this.messageCommande"></span>
+
+                                        <button type="submit " class="btn btn-primary waves-effect waves-light ">Ajouter</button>
+
+                                    </form>
+
+                                </div>
+                                <!-- end card-body -->
+                            </div>
+                            <!-- end card-->
+                        </div>
+                        <!-- end col -->
+                    </div>
+                    <!-- end row -->
+
+
+                    <!-- RADIOS -->
+
+                    <div class="row ">
+
+                    </div>
+                    <!-- end row -->
+
+                </div>
+                <!-- container -->
+
+            </div>
+            <!-- content -->
+
+            <!-- Footer Start -->
+            <app-footer></app-footer>
+            <!-- end Footer -->
+
+        </div>
+
+        <!-- ============================================================== -->
+        <!-- End Page content -->
+        <!-- ============================================================== -->
+
+
+    </div>
+    <!-- END wrapper -->
+
+
+
+    <!-- Right bar overlay-->
+    <div class="rightbar-overlay "></div>
+
+
+
+</body>
+
+</html>
